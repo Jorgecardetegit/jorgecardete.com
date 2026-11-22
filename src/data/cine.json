@@ -1399,7 +1399,7 @@
       {
         "title": "Fargo",
         "year": 1996,
-        "status": "pending"
+        "status": "seen"
       },
       {
         "title": "The Big Lebowski",
@@ -1462,7 +1462,7 @@
         "status": "pending"
       }
     ],
-    "note": "18 largometrajes dirigidos juntos por Joel y Ethan Coen. Solo No Country for Old Men marcada como vista; las otras 17 pendientes (Jorge dijo explícitamente que solo esa). Aparte, fuera del denominador conjunto, sus trabajos en solitario: Joel dirigió The Tragedy of Macbeth (2021) y Ethan Jerry Lee Lewis: Trouble in Mind (2022, documental), Drive-Away Dolls (2024) y Honey Don't! (2025).",
+    "note": "18 largometrajes dirigidos juntos por Joel y Ethan Coen. Fargo y No Country for Old Men están marcadas como vistas; las otras 16, pendientes. Aparte, fuera del denominador conjunto, sus trabajos en solitario: Joel dirigió The Tragedy of Macbeth (2021) y Ethan Jerry Lee Lewis: Trouble in Mind (2022, documental), Drive-Away Dolls (2024) y Honey Don't! (2025).",
     "source": "https://en.wikipedia.org/wiki/Coen_brothers_filmography"
   },
   {
@@ -3007,5 +3007,43 @@
     ],
     "note": "Registro inicial: solo se incluye Annie Hall, confirmada como vista por Jorge. Otras películas de Woody Allen aún no están registradas; esto no significa que no las haya visto.",
     "source": "https://en.wikipedia.org/wiki/Woody_Allen_filmography"
+  },
+  {
+    "id": "michael-bay",
+    "name": "Michael Bay",
+    "partial": true,
+    "films": [
+      {
+        "title": "Bad Boys",
+        "year": 1995,
+        "status": "seen"
+      },
+      {
+        "title": "Bad Boys II",
+        "year": 2003,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo constan las dos primeras Bad Boys, confirmadas como vistas por Jorge. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://www.sonypictures.com.au/movies/bad-boys"
+  },
+  {
+    "id": "adil-bilall",
+    "name": "Adil El Arbi y Bilall Fallah",
+    "partial": true,
+    "films": [
+      {
+        "title": "Bad Boys for Life",
+        "year": 2020,
+        "status": "seen"
+      },
+      {
+        "title": "Bad Boys: Ride or Die",
+        "year": 2024,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo constan estas dos entregas de Bad Boys, confirmadas como vistas por Jorge. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://www.sonypictures.com.au/movies/bad-boys"
   }
 ]
