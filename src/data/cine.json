@@ -3045,5 +3045,48 @@
     ],
     "note": "Registro parcial: solo constan estas dos entregas de Bad Boys, confirmadas como vistas por Jorge. No es una filmografía completa ni hay pendientes marcados.",
     "source": "https://www.sonypictures.com.au/movies/bad-boys"
+  },
+  {
+    "id": "gary-ross",
+    "name": "Gary Ross",
+    "partial": true,
+    "films": [
+      {
+        "title": "Los juegos del hambre",
+        "year": 2012,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta Los juegos del hambre (2012), confirmada como vista por Jorge. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Gary_Ross"
+  },
+  {
+    "id": "francis-lawrence",
+    "name": "Francis Lawrence",
+    "partial": true,
+    "films": [
+      {
+        "title": "Los juegos del hambre: En llamas",
+        "year": 2013,
+        "status": "seen"
+      },
+      {
+        "title": "Los juegos del hambre: Sinsajo. Parte 1",
+        "year": 2014,
+        "status": "seen"
+      },
+      {
+        "title": "Los juegos del hambre: Sinsajo. Parte 2",
+        "year": 2015,
+        "status": "seen"
+      },
+      {
+        "title": "Los juegos del hambre: Balada de pájaros cantores y serpientes",
+        "year": 2023,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo constan estas cuatro entregas de Los juegos del hambre, confirmadas como vistas por Jorge. Amanecer en la cosecha (2026) se añadirá cuando Jorge confirme que la ha visto. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Francis_Lawrence"
   }
 ]
