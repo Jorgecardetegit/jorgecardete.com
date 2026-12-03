@@ -2146,7 +2146,7 @@
       {
         "title": "Mystic River",
         "year": 2003,
-        "status": "unknown"
+        "status": "seen"
       },
       {
         "title": "Million Dollar Baby",
@@ -2229,7 +2229,7 @@
         "status": "unknown"
       }
     ],
-    "note": "40 largometrajes dirigidos por Eastwood según Wikipedia. 4 marcadas como vistas, declaradas por Jorge en octubre: El sargento de hierro, Million Dollar Baby, Gran Torino y La mula. El resto queda sin marcar (unknown, sin negativa explícita; no pendientes). Fuera de la lista: el episodio de televisión Piano Blues (The Blues, 2003) y las películas que solo produjo (Tightrope, Trouble with the Curve, entre otras). Títulos en español de es.wikipedia. Segunda fuente: https://es.wikipedia.org/wiki/Anexo:Filmograf%C3%ADa_de_Clint_Eastwood",
+    "note": "40 largometrajes dirigidos por Eastwood según Wikipedia. 5 marcadas como vistas, declaradas por Jorge: El sargento de hierro, Million Dollar Baby, Gran Torino y La mula (octubre) y Mystic River (3 dic). El resto queda sin marcar (unknown, sin negativa explícita; no pendientes). Fuera de la lista: el episodio de televisión Piano Blues (The Blues, 2003) y las películas que solo produjo (Tightrope, Trouble with the Curve, entre otras). Títulos en español de es.wikipedia. Segunda fuente: https://es.wikipedia.org/wiki/Anexo:Filmograf%C3%ADa_de_Clint_Eastwood",
     "source": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
   },
   {
@@ -3088,5 +3088,19 @@
     ],
     "note": "Registro parcial: solo constan estas cuatro entregas de Los juegos del hambre, confirmadas como vistas por Jorge. Amanecer en la cosecha (2026) se añadirá cuando Jorge confirme que la ha visto. No es una filmografía completa ni hay pendientes marcados.",
     "source": "https://en.wikipedia.org/wiki/Francis_Lawrence"
+  },
+  {
+    "id": "jon-turteltaub",
+    "name": "Jon Turteltaub",
+    "partial": true,
+    "films": [
+      {
+        "title": "Megalodón",
+        "year": 2018,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta Megalodón (The Meg, 2018), confirmada como vista por Jorge el 3 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Jon_Turteltaub"
   }
 ]
