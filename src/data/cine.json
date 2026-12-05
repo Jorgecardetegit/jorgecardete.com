@@ -959,7 +959,7 @@
       {
         "title": "House of Gucci",
         "year": 2021,
-        "status": "unknown"
+        "status": "seen"
       },
       {
         "title": "Napoleon",
@@ -977,7 +977,7 @@
         "status": "unknown"
       }
     ],
-    "note": "30 largometrajes estrenados como director. 9 marcados como vistos (Los duelistas, Alien, Blade Runner, Thelma & Louise, Gladiator, American Gangster, Prometheus, The Martian y Napoleon). No cuentan como películas distintas los montajes alternativos (montaje del director de Blade Runner, Kingdom of Heaven, Napoleon...) ni las que solo ha producido (Blade Runner 2049, etc.).",
+    "note": "30 largometrajes estrenados como director. 10 marcados como vistos (Los duelistas, Alien, Blade Runner, Thelma & Louise, Gladiator, American Gangster, Prometheus, The Martian, Napoleon y House of Gucci). No cuentan como películas distintas los montajes alternativos (montaje del director de Blade Runner, Kingdom of Heaven, Napoleon...) ni las que solo ha producido (Blade Runner 2049, etc.).",
     "source": "https://www.fandango.com/people/ridley-scott-605346/film-credits"
   },
   {
@@ -3160,18 +3160,18 @@
     "source": "https://en.wikipedia.org/wiki/Coralie_Fargeat"
   },
   {
-    "id": "john-lee-hancock",
-    "name": "John Lee Hancock",
+    "id": "yorgos-lanthimos",
+    "name": "Yorgos Lanthimos",
     "partial": true,
     "films": [
       {
-        "title": "The Little Things",
-        "year": 2021,
+        "title": "Poor Things",
+        "year": 2023,
         "status": "seen"
       }
     ],
-    "note": "Registro parcial: solo consta The Little Things (2021), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
-    "source": "https://en.wikipedia.org/wiki/John_Lee_Hancock"
+    "note": "Registro parcial: solo consta Poor Things (2023), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Yorgos_Lanthimos"
   },
   {
     "id": "zach-cregger",
