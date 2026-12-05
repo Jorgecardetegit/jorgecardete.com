@@ -964,7 +964,7 @@
       {
         "title": "Napoleon",
         "year": 2023,
-        "status": "unknown"
+        "status": "seen"
       },
       {
         "title": "Gladiator II",
@@ -977,7 +977,7 @@
         "status": "unknown"
       }
     ],
-    "note": "30 largometrajes estrenados como director. 5 marcados como vistos (Blade Runner, Gladiator, American Gangster, Prometheus y The Martian). No cuentan como películas distintas los montajes alternativos (montaje del director de Blade Runner, Kingdom of Heaven, Napoleon...) ni las que solo ha producido (Blade Runner 2049, etc.).",
+    "note": "30 largometrajes estrenados como director. 9 marcados como vistos (Los duelistas, Alien, Blade Runner, Thelma & Louise, Gladiator, American Gangster, Prometheus, The Martian y Napoleon). No cuentan como películas distintas los montajes alternativos (montaje del director de Blade Runner, Kingdom of Heaven, Napoleon...) ni las que solo ha producido (Blade Runner 2049, etc.).",
     "source": "https://www.fandango.com/people/ridley-scott-605346/film-credits"
   },
   {
@@ -3102,5 +3102,89 @@
     ],
     "note": "Registro parcial: solo consta Megalodón (The Meg, 2018), confirmada como vista por Jorge el 3 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
     "source": "https://en.wikipedia.org/wiki/Jon_Turteltaub"
+  },
+  {
+    "id": "myrick-sanchez",
+    "name": "Daniel Myrick y Eduardo Sánchez",
+    "partial": true,
+    "films": [
+      {
+        "title": "El proyecto de la bruja de Blair",
+        "year": 1999,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta El proyecto de la bruja de Blair (1999), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/The_Blair_Witch_Project"
+  },
+  {
+    "id": "james-wan",
+    "name": "James Wan",
+    "partial": true,
+    "films": [
+      {
+        "title": "El conjuro",
+        "year": 2013,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta El conjuro (2013), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/James_Wan"
+  },
+  {
+    "id": "wes-craven",
+    "name": "Wes Craven",
+    "partial": true,
+    "films": [
+      {
+        "title": "Scream",
+        "year": 1996,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta Scream (1996), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Wes_Craven"
+  },
+  {
+    "id": "coralie-fargeat",
+    "name": "Coralie Fargeat",
+    "partial": true,
+    "films": [
+      {
+        "title": "La sustancia",
+        "year": 2024,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta La sustancia (2024), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Coralie_Fargeat"
+  },
+  {
+    "id": "john-lee-hancock",
+    "name": "John Lee Hancock",
+    "partial": true,
+    "films": [
+      {
+        "title": "The Little Things",
+        "year": 2021,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta The Little Things (2021), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/John_Lee_Hancock"
+  },
+  {
+    "id": "zach-cregger",
+    "name": "Zach Cregger",
+    "partial": true,
+    "films": [
+      {
+        "title": "Weapons",
+        "year": 2025,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta Weapons (2025), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Zach_Cregger"
   }
 ]
