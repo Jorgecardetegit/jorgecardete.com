@@ -3140,9 +3140,14 @@
         "title": "Scream",
         "year": 1996,
         "status": "seen"
+      },
+      {
+        "title": "Pesadilla en Elm Street",
+        "year": 1984,
+        "status": "seen"
       }
     ],
-    "note": "Registro parcial: solo consta Scream (1996), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "note": "Registro parcial: solo constan Scream (1996) y Pesadilla en Elm Street (1984), confirmadas como vistas por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
     "source": "https://en.wikipedia.org/wiki/Wes_Craven"
   },
   {
@@ -3186,5 +3191,19 @@
     ],
     "note": "Registro parcial: solo consta Weapons (2025), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
     "source": "https://en.wikipedia.org/wiki/Zach_Cregger"
+  },
+  {
+    "id": "armando-iannucci",
+    "name": "Armando Iannucci",
+    "partial": true,
+    "films": [
+      {
+        "title": "La muerte de Stalin",
+        "year": 2017,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta La muerte de Stalin (2017), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Armando_Iannucci"
   }
 ]
