@@ -527,7 +527,7 @@
       {
         "title": "Dunkerque",
         "year": 2017,
-        "status": "pending"
+        "status": "seen"
       },
       {
         "title": "Tenet",
@@ -3205,5 +3205,34 @@
     ],
     "note": "Registro parcial: solo consta La muerte de Stalin (2017), confirmada como vista por Jorge el 5 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
     "source": "https://en.wikipedia.org/wiki/Armando_Iannucci"
+  },
+  {
+    "id": "david-lean",
+    "name": "David Lean",
+    "partial": true,
+    "films": [
+      {
+        "title": "El puente sobre el río Kwai",
+        "year": 1957,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta El puente sobre el río Kwai (1957), confirmada como vista por Jorge el 6 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/David_Lean"
+  },
+  {
+    "id": "fernando-meirelles",
+    "name": "Fernando Meirelles",
+    "partial": true,
+    "films": [
+      {
+        "title": "Ciudad de Dios",
+        "year": 2002,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta Ciudad de Dios (2002), confirmada como vista por Jorge el 6 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Fernando_Meirelles"
   }
 ]
+
