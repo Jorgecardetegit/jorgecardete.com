@@ -2485,7 +2485,7 @@
       {
         "title": "Los siete samuráis",
         "year": 1954,
-        "status": "unknown"
+        "status": "seen"
       },
       {
         "title": "Crónica de un ser vivo",
@@ -2568,7 +2568,7 @@
         "status": "unknown"
       }
     ],
-    "note": "30 largometrajes de su filmografía habitual. Ninguna marcada como vista (unknown, sin negativa explícita). Aparte: Those Who Make Tomorrow (1946), codirigida con Hideo Sekigawa y Kajirō Yamamoto y repudiada por el propio Kurosawa, por lo que la cuenta canónica es 30. Títulos en español del artículo de es.wikipedia sobre Kurosawa.",
+    "note": "30 largometrajes de su filmografía habitual. 1 vista (Los siete samuráis, confirmada por Jorge el 6 dic 2026); el resto unknown, sin negativa explícita. Aparte: Those Who Make Tomorrow (1946), codirigida con Hideo Sekigawa y Kajirō Yamamoto y repudiada por el propio Kurosawa, por lo que la cuenta canónica es 30. Títulos en español del artículo de es.wikipedia sobre Kurosawa.",
     "source": "https://en.wikipedia.org/wiki/List_of_works_by_Akira_Kurosawa"
   },
   {
@@ -3233,6 +3233,21 @@
     ],
     "note": "Registro parcial: solo consta Ciudad de Dios (2002), confirmada como vista por Jorge el 6 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
     "source": "https://en.wikipedia.org/wiki/Fernando_Meirelles"
+  },
+  {
+    "id": "roger-donaldson",
+    "name": "Roger Donaldson",
+    "partial": true,
+    "films": [
+      {
+        "title": "The World's Fastest Indian",
+        "year": 2005,
+        "status": "seen"
+      }
+    ],
+    "note": "Registro parcial: solo consta The World's Fastest Indian (2005), confirmada como vista por Jorge el 6 dic 2026. No es una filmografía completa ni hay pendientes marcados.",
+    "source": "https://en.wikipedia.org/wiki/Roger_Donaldson"
   }
 ]
+
 
