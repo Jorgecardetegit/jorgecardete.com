@@ -27,8 +27,8 @@ export default defineConfig({
     mdx(),
     sitemap({
       i18n: { defaultLocale: 'es', locales: { es: 'es-ES', en: 'en-US' } },
-      // Landings de campaña y páginas legales fuera del sitemap.
-      filter: (page) => !/^\/(en\/)?(aprende\/cine(?:\/|$)|lp\/|privacidad|privacy|cookies|aviso-legal|legal-notice)/.test(new URL(page).pathname),
+      // Cuadernos personales, landings de campaña y páginas legales fuera del sitemap.
+      filter: (page) => !/^\/(en\/)?(aprende\/(?:cine|series)(?:\/|$)|lp\/|privacidad|privacy|cookies|aviso-legal|legal-notice)/.test(new URL(page).pathname),
     }),
   ],
 });
