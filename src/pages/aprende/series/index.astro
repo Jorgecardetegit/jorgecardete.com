@@ -1,0 +1,78 @@
+---
+import Base from '../../../layouts/Base.astro';
+
+const groups = [
+  { id: 'viendo', label: 'Viendo ahora', titles: ['Perdidos (Lost)'] },
+  { id: 'vistas', label: 'Vistas', titles: [
+    'Breaking Bad',
+    'Better Call Saul',
+    'Peaky Blinders',
+    'Prison Break',
+    'Juego de tronos',
+    'Stranger Things',
+    'The Walking Dead',
+    'The Office (EE. UU.)',
+    'Shameless (EE. UU.)',
+    'Chernobyl',
+    'La casa de papel',
+    'Ataque a los titanes (Attack on Titan)',
+    'El Señor de los Anillos: Los Anillos de Poder',
+  ] },
+  { id: 'a-medias', label: 'A medias', titles: [
+    'Black Mirror',
+    'Friends',
+    'Los Simpson',
+    'Aquí no hay quien viva',
+    'La que se avecina',
+  ] },
+];
+const summary = ['vistas', 'viendo', 'a-medias'].map((id) => groups.find((group) => group.id === id)!);
+---
+<Base title="Cuaderno de series" description="Seguimiento personal de series." translated={false} noindex bare>
+  <main class="series">
+    <header>
+      <div class="topline"><a href="/">← jorge.dev</a><span>APRENDIZAJES / SERIES</span></div>
+      <h1>Cuaderno de series<span>.</span></h1>
+      <p class="intro">Lo que he visto, lo que estoy viendo y lo que dejé a medias.</p>
+    </header>
+    <nav class="summary" aria-label="Resumen por estado">
+      {summary.map(({ id, label, titles }) => (
+        <a href={`#${id}`}><strong>{titles.length}</strong><span>{label}</span></a>
+      ))}
+    </nav>
+    {groups.map(({ id, label, titles }) => (
+      <section id={id} aria-labelledby={`${id}-titulo`}>
+        <h2 id={`${id}-titulo`}>{label}</h2>
+        <ul>{titles.map((title) => <li>{title}</li>)}</ul>
+      </section>
+    ))}
+    <footer>Solo aparecen series con un estado confirmado. El registro va por separado del cuaderno de cine.</footer>
+  </main>
+</Base>
+
+<style>
+  .series { max-width: 880px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 24px; }
+  .topline { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; font: 12px var(--mono); color: var(--muted); }
+  .topline a { color: var(--ink); }
+  h1 { font-family: var(--display); font-size: clamp(38px, 7vw, 68px); letter-spacing: -.04em; line-height: 1.05; margin: 44px 0 12px; }
+  h1 span { color: var(--terracotta); }
+  .intro { font-size: 18px; color: var(--text-soft); margin: 0; }
+  .summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0 32px; }
+  .summary a { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); background: var(--card); text-decoration: none; }
+  .summary a:hover, .summary a:focus-visible { border-color: var(--terracotta); }
+  .summary strong { font: 700 30px/1.1 var(--display); }
+  .summary span { font-size: 13px; color: var(--text-soft); }
+  section { margin: 0 0 32px; scroll-margin-top: 20px; }
+  h2 { font: 700 27px/1.2 var(--display); margin: 0 0 10px; }
+  ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  li { padding: 9px 4px; border-bottom: 1px solid var(--line); }
+  footer { border-top: 2px solid var(--ink); padding-top: 16px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 480px) {
+    .series { padding: 24px 16px 40px; }
+    .summary { gap: 8px; }
+    .summary a { padding: 12px 8px; }
+    .summary strong { font-size: 24px; }
+    .summary span { font-size: 12px; }
+  }
+</style>
